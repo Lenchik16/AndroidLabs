@@ -8,7 +8,7 @@
 | :---: | --- | --- | :---: | --- |
 | 1 | Лабораторная работа №1 | [`labs/lab1`](labs/lab1/) | Закрыта | Зачтена в рамках реализации [ЛР №2 (MiniQuiz)](labs/lab2-mini-quiz/) |
 | 2 | Мини-квиз (`MiniQuiz`) | [`labs/lab2-mini-quiz`](labs/lab2-mini-quiz/) | Выполнена | Интерактивная викторина на Jetpack Compose ([`MainActivity.kt`](labs/lab2-mini-quiz/app/src/main/java/com/example/miniquiz/MainActivity.kt)) |
-| 3 | Лабораторная работа №3 | [`labs/lab3`](labs/lab3/) | Не выдана | Задание ещё не выдано |
+| 3 | Каталог электроники (`TechStore`) | [`labs/lab3`](labs/lab3/) | Выполнена | Каталог товаров с карточками, экраном товара и типобезопасной навигацией ([`App.kt`](labs/lab3/app/src/main/java/com/example/techstore/App.kt)) |
 | 4 | Лабораторная работа №4 | [`labs/lab4`](labs/lab4/) | Не выдана | Задание ещё не выдано |
 | 5 | Лабораторная работа №5 | [`labs/lab5`](labs/lab5/) | Не выдана | Задание ещё не выдано |
 | 6 | Лабораторная работа №6 | [`labs/lab6`](labs/lab6/) | Не выдана | Задание ещё не выдано |
