@@ -51,6 +51,9 @@ fun HomeScreen(
         }
         Spacer(modifier = Modifier.height(12.dp))
         LazyColumn(
+            modifier = Modifier
+                .fillMaxWidth()
+                .weight(1f),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             items(products, key = { it.id }) { product ->
