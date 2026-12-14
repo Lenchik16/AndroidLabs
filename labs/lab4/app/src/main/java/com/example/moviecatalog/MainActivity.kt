@@ -4,31 +4,24 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.moviecatalog.data.local.AppDatabase
+import com.example.moviecatalog.ui.MovieCatalogScreen
+import com.example.moviecatalog.ui.MovieViewModel
+import com.example.moviecatalog.ui.MovieViewModelFactory
 import com.example.moviecatalog.ui.theme.MovieCatalogTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        val movieDao = AppDatabase.getInstance(applicationContext).movieDao()
         setContent {
             MovieCatalogTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Box(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .padding(innerPadding),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        Text(text = "Каталог фильмов")
-                    }
-                }
+                val viewModel: MovieViewModel = viewModel(
+                    factory = MovieViewModelFactory(movieDao)
+                )
+                MovieCatalogScreen(viewModel = viewModel)
             }
         }
     }
