@@ -9,6 +9,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import java.io.IOException
 
 class UsersViewModel(
     private val repository: UserRepository = UserRepository()
@@ -32,11 +33,10 @@ class UsersViewModel(
                 _uiState.value = UsersUiState.Success(users)
             } catch (e: CancellationException) {
                 throw e
-            } catch (e: Exception) {
-                _uiState.value = UsersUiState.Error(
-                    e.localizedMessage?.takeIf { it.isNotBlank() }
-                        ?: "Не удалось загрузить список пользователей"
-                )
+            } catch (_: IOException) {
+                _uiState.value = UsersUiState.Error("Нет подключения к интернету")
+            } catch (_: Exception) {
+                _uiState.value = UsersUiState.Error("Не удалось загрузить пользователей")
             }
         }
     }

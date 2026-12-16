@@ -14,6 +14,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
+import java.io.IOException
 
 @OptIn(ExperimentalCoroutinesApi::class)
 class UsersViewModelTest {
@@ -49,7 +50,17 @@ class UsersViewModelTest {
 
         val state = viewModel.uiState.value
         assertTrue(state is UsersUiState.Error)
-        assertEquals("Network error", (state as UsersUiState.Error).message)
+        assertEquals("Не удалось загрузить пользователей", (state as UsersUiState.Error).message)
+    }
+
+    @Test
+    fun `io failure sets no internet Error state`() = runTest {
+        val fakeApi = FakeUserApi { throw IOException("No internet") }
+        val viewModel = UsersViewModel(UserRepository(fakeApi))
+
+        val state = viewModel.uiState.value
+        assertTrue(state is UsersUiState.Error)
+        assertEquals("Нет подключения к интернету", (state as UsersUiState.Error).message)
     }
 
     @Test
