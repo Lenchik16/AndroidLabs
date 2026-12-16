@@ -6,11 +6,11 @@
 
 | № | Работа | Папка | Статус | Примечание |
 | :---: | --- | --- | :---: | --- |
-| 1 | Лабораторная работа №1 | [`labs/lab1`](labs/lab1/) | Закрыта | Зачтена в рамках реализации [ЛР №2 (MiniQuiz)](labs/lab2-mini-quiz/) |
+| 1 | Лабораторная работа №1 | [`labs/lab1`](labs/lab1/) | Выполнена | Зачтена в рамках реализации [ЛР №2 (MiniQuiz)](labs/lab2-mini-quiz/) |
 | 2 | Мини-квиз (`MiniQuiz`) | [`labs/lab2-mini-quiz`](labs/lab2-mini-quiz/) | Выполнена | Интерактивная викторина на Jetpack Compose ([`MainActivity.kt`](labs/lab2-mini-quiz/app/src/main/java/com/example/miniquiz/MainActivity.kt)) |
 | 3 | Каталог электроники (`TechStore`) | [`labs/lab3`](labs/lab3/) | Выполнена | Каталог товаров с карточками, экраном товара и типобезопасной навигацией ([`App.kt`](labs/lab3/app/src/main/java/com/example/techstore/App.kt)) |
 | 4 | Каталог фильмов (`MovieCatalog`) | [`labs/lab4`](labs/lab4/) | Выполнена | Каталог фильмов на Jetpack Compose и Room с фильтрацией и CRUD ([`MainActivity.kt`](labs/lab4/app/src/main/java/com/example/moviecatalog/MainActivity.kt)) |
-| 5 | Лабораторная работа №5 | [`labs/lab5`](labs/lab5/) | Не выдана | Задание ещё не выдано |
+| 5 | Список пользователей (`UserList`) | [`labs/lab5`](labs/lab5/) | Выполнена | Загрузка пользователей с JSONPlaceholder через Retrofit, корутины и Compose ([`MainActivity.kt`](labs/lab5/app/src/main/java/com/example/userlist/MainActivity.kt)) |
 | 6 | Лабораторная работа №6 | [`labs/lab6`](labs/lab6/) | Не выдана | Задание ещё не выдано |
 
 ## Структура репозитория
